@@ -271,6 +271,9 @@ The model cards for each model variant are available in their respective Hugging
 ## License 
 All Granite 4.0 Nano Language Models are distributed under [Apache 2.0](./LICENSE) license.
 
+## Disclosures
+Please find disclosures information [here](https://github.com/ibm-granite/granite-4.0-nano-language-models/tree/main/disclosures).
+
 ## Would you like to provide feedback?
 Please let us know your comments about our family of language models by visiting our [collection](https://huggingface.co/collections/ibm-granite/granite-40-nano-language-models-68e5775c80b60e43b72cfa16). Select the repository of the model you would like to provide feedback about. Then, go to *Community* tab, and click on *New discussion*. Alternatively, you can also post any questions/comments on our [github discussions page](https://github.com/orgs/ibm-granite/discussions).
 
